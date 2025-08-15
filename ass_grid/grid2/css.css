@@ -1,0 +1,57 @@
+*{
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+     margin: 0;
+    padding: 0;
+}
+*{
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+.layout{
+    height: 100vh;
+     display: grid;
+     grid-template-columns: repeat(10, 1fr);
+  grid-template-rows: 50px auto 50px;
+  grid-template-areas:
+" head head head head head head head head head head" 
+  "sec sec sec sec sec sec sec asid asid asid "
+  "foot foot foot foot foot foot foot foot foot foot";
+}
+header{
+  grid-area: head;
+    background-color: #03a9f4;
+    color: white;
+    padding: 15px;
+}
+header::before{
+    content: "Header";
+}
+section{
+  grid-area: sec;
+    background-color: #ff5722;
+    color: white;
+    padding: 15px;
+}
+section::before{
+    content: "Section";
+}
+aside{
+  grid-area: asid;
+    background-color: #607d8b;
+    color: white;
+    padding: 15px;
+}
+aside::before{
+    content: "Aside";
+}
+footer{
+  grid-area: foot;
+    background-color: #009688;
+    color: white;
+    padding: 15px;
+}
+footer::before{
+    content: "Footer";
+}
